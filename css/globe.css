@@ -1,0 +1,56 @@
+/* ATLAS — 3D Globe */
+.globe-card {
+  position: relative;
+  height: clamp(360px, 70vh, 760px);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 50% 42%, #10244a 0%, #081229 48%, #040813 100%);
+  isolation: isolate;
+}
+:root[data-theme="light"] .globe-card {
+  background: radial-gradient(ellipse at 50% 42%, #f4f9ff 0%, #d9e8f7 55%, #bcd3ea 100%);
+}
+.globe-stage { position: absolute; inset: 0; }
+.globe-canvas { display: block; width: 100%; height: 100%; touch-action: none; outline: none; cursor: grab; }
+.globe-canvas:active { cursor: grabbing; }
+.globe-canvas:focus-visible { box-shadow: inset 0 0 0 3px var(--accent); }
+
+.globe-loading {
+  position: absolute; inset: 0; z-index: 2;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--space-3);
+  color: #cfe0ff; font-size: 0.95rem; background: inherit;
+}
+:root[data-theme="light"] .globe-loading { color: #23405f; }
+.globe-loading[hidden] { display: none; }
+.spinner { width: 34px; height: 34px; border-radius: 50%; border: 3px solid color-mix(in srgb, currentColor 25%, transparent); border-top-color: var(--accent); animation: globe-spin 0.9s linear infinite; }
+@keyframes globe-spin { to { transform: rotate(360deg); } }
+:root[data-motion="reduced"] .spinner { animation-duration: 2.4s; }
+
+.globe-tip {
+  position: absolute; left: 0; top: 0; z-index: 3; pointer-events: none; white-space: nowrap;
+  padding: 6px 10px; border-radius: var(--radius-md); font-size: 0.85rem; font-weight: 600;
+  background: color-mix(in srgb, var(--surface) 92%, transparent); color: var(--text);
+  border: 1px solid var(--border-strong); box-shadow: var(--shadow-md);
+}
+.globe-tip[hidden] { display: none; }
+
+.globe-controls { position: absolute; right: var(--space-3); top: var(--space-3); z-index: 3; display: grid; gap: var(--space-2); }
+.globe-controls[hidden] { display: none; }
+.globe-controls .icon-btn { background: color-mix(in srgb, var(--surface) 88%, transparent); backdrop-filter: blur(6px); }
+
+.globe-card--fallback { height: auto; min-height: 280px; background: var(--surface); display: grid; place-items: center; }
+.globe-fallback { border: 0; }
+
+.lg-fav { background: color-mix(in srgb, #f5a524 70%, var(--map-land)); }
+.globe-hint { margin-top: var(--space-3); }
+
+@media (max-width: 960px) {
+  .globe-card { height: clamp(320px, 62vh, 560px); }
+}
+@media (max-width: 640px) {
+  .globe-card { height: min(86vw, 62vh); min-height: 300px; }
+  .globe-controls { grid-auto-flow: column; right: auto; left: 50%; top: auto; bottom: var(--space-3); transform: translateX(-50%); }
+  .globe-tip { display: none; }
+}

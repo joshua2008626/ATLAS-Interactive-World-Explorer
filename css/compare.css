@@ -1,0 +1,60 @@
+/* ATLAS — country comparison */
+:root { --cmp-0: var(--accent); --cmp-1: var(--teal); --cmp-2: #f59e0b; }
+:root[data-theme="light"] { --cmp-2: #b45309; }
+
+.cmp-picker { display: flex; flex-wrap: wrap; align-items: flex-start; gap: var(--space-3); margin-bottom: var(--space-5); }
+.cmp-slots { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: var(--space-3); flex: 1 1 520px; }
+.cmp-slot.is-filled {
+  display: flex; align-items: center; gap: var(--space-3); min-height: 44px; padding: 6px 6px 6px var(--space-4);
+  background: var(--surface); border: 1px solid var(--border-strong); border-radius: var(--radius-md);
+}
+.cmp-slot__flag { font-size: 1.6rem; line-height: 1; }
+.cmp-slot__name { flex: 1; min-width: 0; font-weight: 600; display: flex; flex-direction: column; line-height: 1.2; }
+.cmp-slot__name small { color: var(--text-muted); font-weight: 400; }
+.cmp-slot .icon-btn { width: 36px; height: 36px; }
+.cmp-picker__actions { display: flex; align-items: center; min-height: 44px; }
+
+.cmp-cards { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: var(--space-4); margin-bottom: var(--space-4); }
+.cmp-card { text-align: center; border-top: 4px solid var(--cmp-0); }
+.cmp-card--1 { border-top-color: var(--cmp-1); }
+.cmp-card--2 { border-top-color: var(--cmp-2); }
+.cmp-card__flag { font-size: 3rem; line-height: 1; margin-bottom: var(--space-2); }
+.cmp-card h2 { margin-bottom: 4px; font-size: 1.2rem; }
+.cmp-card h2 a { color: var(--text); }
+.cmp-card p { margin: 0; color: var(--text-muted); font-size: 0.88rem; }
+
+.cmp-charts { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--space-4); margin-bottom: var(--space-4); }
+.cmp-chart h3 { margin-bottom: var(--space-4); }
+.bars { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-4); }
+.bars__label { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; font-weight: 600; font-size: 0.9rem; margin-bottom: 6px; }
+.bars__track { height: 12px; border-radius: var(--radius-pill); background: var(--surface-2); overflow: hidden; }
+.bars__track--empty { background: repeating-linear-gradient(135deg, var(--surface-2) 0 6px, transparent 6px 12px); }
+.bars__fill { height: 100%; border-radius: inherit; background: var(--cmp-0); transition: width 500ms var(--ease); }
+.bars__fill--1 { background: var(--cmp-1); }
+.bars__fill--2 { background: var(--cmp-2); }
+.bars__value { margin-top: 6px; font-size: 0.85rem; color: var(--text-muted); font-variant-numeric: tabular-nums; }
+.bars__value--na { color: var(--text-faint); font-style: italic; }
+.diff { margin: var(--space-4) 0 0; padding: var(--space-3) var(--space-4) var(--space-3) 1.6em; background: var(--surface-2); border-radius: var(--radius-md); font-size: 0.85rem; color: var(--text-muted); display: grid; gap: 4px; }
+
+.cmp-table { display: grid; }
+.cmp-row { display: grid; grid-template-columns: 170px repeat(var(--n), minmax(0, 1fr)); gap: var(--space-4); padding: 12px 0; border-bottom: 1px solid var(--border); align-items: start; }
+.cmp-row:last-child { border-bottom: 0; }
+.cmp-label { color: var(--text-muted); font-size: 0.85rem; font-weight: 600; }
+.cmp-cell { font-weight: 500; font-size: 0.92rem; overflow-wrap: anywhere; }
+.cmp-cell small { color: var(--text-faint); font-weight: 400; }
+.cmp-cell--head { font-family: var(--font-display); font-weight: 800; border-bottom: 3px solid var(--cmp-0); padding-bottom: 4px; }
+.cmp-cell--1 { border-bottom-color: var(--cmp-1); }
+.cmp-cell--2 { border-bottom-color: var(--cmp-2); }
+.cmp-row--head { position: sticky; top: var(--topbar-h); z-index: 3; background: var(--surface); }
+
+@media (max-width: 760px) {
+  .cmp-row { grid-template-columns: 1fr; gap: 6px; }
+  .cmp-row--head { display: none; }
+  .cmp-cell::before { content: attr(data-country) ": "; color: var(--text-faint); font-weight: 600; }
+  .cmp-cards { gap: var(--space-2); }
+  .cmp-card { padding: var(--space-3); }
+  .cmp-card__flag { font-size: 2rem; }
+  .cmp-card h2 { font-size: 0.95rem; }
+  .cmp-card p { display: none; }
+  .cmp-charts { grid-template-columns: 1fr; }
+}

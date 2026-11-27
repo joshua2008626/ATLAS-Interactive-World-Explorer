@@ -1,0 +1,109 @@
+/* ATLAS — design tokens and themes */
+:root {
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Manrope", "Inter", system-ui, sans-serif;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  --sidebar-w: 264px;
+  --sidebar-w-collapsed: 76px;
+  --topbar-h: 64px;
+
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --dur: 180ms;
+
+  --accent-h: 217;
+  --accent: hsl(var(--accent-h) 91% 60%);
+  --accent-strong: hsl(var(--accent-h) 91% 52%);
+  --accent-soft: hsl(var(--accent-h) 91% 60% / 0.14);
+  --teal: #2dd4bf;
+  --teal-soft: rgba(45, 212, 191, 0.14);
+  --success: #34d399;
+  --warning: #fbbf24;
+  --danger: #f87171;
+}
+
+/* Dark (default) */
+:root,
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0a1224;
+  --bg-elevated: #0e1a33;
+  --surface: #131f3a;
+  --surface-2: #19284a;
+  --surface-hover: #1d2e54;
+  --border: rgba(148, 170, 214, 0.16);
+  --border-strong: rgba(148, 170, 214, 0.3);
+  --text: #f1f5fb;
+  --text-muted: #a3b1cc;
+  --text-faint: #71829f;
+  --shadow-sm: 0 1px 2px rgba(2, 6, 18, 0.4);
+  --shadow-md: 0 8px 24px rgba(2, 6, 18, 0.35);
+  --shadow-lg: 0 20px 48px rgba(2, 6, 18, 0.5);
+  --hero-gradient: radial-gradient(900px 360px at 85% -10%, hsl(var(--accent-h) 91% 60% / 0.22), transparent 60%),
+    radial-gradient(700px 300px at 0% 110%, rgba(45, 212, 191, 0.14), transparent 60%);
+  --map-ocean: #0b1730;
+  --map-land: #22365f;
+  --map-land-hover: hsl(var(--accent-h) 91% 60%);
+}
+
+/* Light */
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f3f6fb;
+  --bg-elevated: #ffffff;
+  --surface: #ffffff;
+  --surface-2: #eef2f9;
+  --surface-hover: #e6ecf7;
+  --border: rgba(30, 50, 90, 0.13);
+  --border-strong: rgba(30, 50, 90, 0.28);
+  --text: #0e1a33;
+  --text-muted: #4a5b7a;
+  --text-faint: #7384a3;
+  --accent: hsl(var(--accent-h) 85% 48%);
+  --accent-strong: hsl(var(--accent-h) 85% 40%);
+  --accent-soft: hsl(var(--accent-h) 85% 48% / 0.12);
+  --teal: #0d9488;
+  --teal-soft: rgba(13, 148, 136, 0.12);
+  --success: #059669;
+  --warning: #b45309;
+  --danger: #dc2626;
+  --shadow-sm: 0 1px 2px rgba(20, 40, 80, 0.08);
+  --shadow-md: 0 8px 24px rgba(20, 40, 80, 0.1);
+  --shadow-lg: 0 20px 48px rgba(20, 40, 80, 0.16);
+  --hero-gradient: radial-gradient(900px 360px at 85% -10%, hsl(var(--accent-h) 85% 48% / 0.14), transparent 60%),
+    radial-gradient(700px 300px at 0% 110%, rgba(13, 148, 136, 0.1), transparent 60%);
+  --map-ocean: #dfe9f7;
+  --map-land: #b8c8e4;
+  --map-land-hover: hsl(var(--accent-h) 85% 48%);
+}
+
+/* Reduced motion: user setting or OS preference */
+:root[data-motion="reduced"] *,
+:root[data-motion="reduced"] *::before,
+:root[data-motion="reduced"] *::after {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
+  scroll-behavior: auto !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  :root:not([data-motion="full"]) *,
+  :root:not([data-motion="full"]) *::before,
+  :root:not([data-motion="full"]) *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

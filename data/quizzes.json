@@ -1,0 +1,670 @@
+{
+ "version": 1,
+ "updated": "2026-11-25",
+ "notes": "World-fact questions authored for ATLAS from widely documented geographic facts. Records marked difficulty easy/medium/hard. Figures are rounded; please spot-check before publishing.",
+ "facts": [
+  {
+   "id": "f01",
+   "difficulty": "easy",
+   "prompt": "Which is the largest ocean on Earth?",
+   "answer": "Pacific Ocean",
+   "options": [
+    "Pacific Ocean",
+    "Atlantic Ocean",
+    "Indian Ocean",
+    "Arctic Ocean"
+   ],
+   "explanation": "The Pacific Ocean covers about a third of Earth's surface and is larger than all of the world's land combined."
+  },
+  {
+   "id": "f02",
+   "difficulty": "easy",
+   "prompt": "Which is the smallest of the world's five oceans?",
+   "answer": "Arctic Ocean",
+   "options": [
+    "Arctic Ocean",
+    "Southern Ocean",
+    "Indian Ocean",
+    "Atlantic Ocean"
+   ],
+   "explanation": "The Arctic Ocean, around the North Pole, is the smallest and shallowest of the five oceans."
+  },
+  {
+   "id": "f03",
+   "difficulty": "easy",
+   "prompt": "Which mountain has the highest summit above sea level?",
+   "answer": "Mount Everest",
+   "options": [
+    "Mount Everest",
+    "K2",
+    "Kangchenjunga",
+    "Mount Kilimanjaro"
+   ],
+   "explanation": "Mount Everest, on the border of Nepal and China (Tibet), rises to about 8,849 metres above sea level."
+  },
+  {
+   "id": "f04",
+   "difficulty": "easy",
+   "prompt": "Which is the largest hot desert in the world?",
+   "answer": "Sahara",
+   "options": [
+    "Sahara",
+    "Gobi",
+    "Kalahari",
+    "Arabian Desert"
+   ],
+   "explanation": "The Sahara in northern Africa covers roughly 9 million square kilometres. Antarctica is larger but is a cold desert."
+  },
+  {
+   "id": "f05",
+   "difficulty": "easy",
+   "prompt": "Which continent is the coldest and driest?",
+   "answer": "Antarctica",
+   "options": [
+    "Antarctica",
+    "Asia",
+    "Europe",
+    "North America"
+   ],
+   "explanation": "Antarctica has the lowest temperatures on Earth and very little precipitation, which makes it a polar desert."
+  },
+  {
+   "id": "f06",
+   "difficulty": "easy",
+   "prompt": "Which line of latitude is at 0 degrees?",
+   "answer": "The Equator",
+   "options": [
+    "The Equator",
+    "The Tropic of Cancer",
+    "The Prime Meridian",
+    "The Arctic Circle"
+   ],
+   "explanation": "The Equator divides Earth into the Northern and Southern Hemispheres. The Prime Meridian is a line of longitude, not latitude."
+  },
+  {
+   "id": "f07",
+   "difficulty": "easy",
+   "prompt": "Which is the largest island in the world (not counting continents)?",
+   "answer": "Greenland",
+   "options": [
+    "Greenland",
+    "Madagascar",
+    "Borneo",
+    "New Guinea"
+   ],
+   "explanation": "Greenland covers about 2.17 million square kilometres. Australia is treated as a continent rather than an island."
+  },
+  {
+   "id": "f08",
+   "difficulty": "easy",
+   "prompt": "Which canal connects the Mediterranean Sea with the Red Sea?",
+   "answer": "Suez Canal",
+   "options": [
+    "Suez Canal",
+    "Panama Canal",
+    "Kiel Canal",
+    "Corinth Canal"
+   ],
+   "explanation": "The Suez Canal in Egypt lets ships travel between Europe and Asia without sailing around Africa."
+  },
+  {
+   "id": "f09",
+   "difficulty": "easy",
+   "prompt": "Which canal connects the Atlantic and Pacific oceans through Central America?",
+   "answer": "Panama Canal",
+   "options": [
+    "Panama Canal",
+    "Suez Canal",
+    "Erie Canal",
+    "Grand Canal"
+   ],
+   "explanation": "The Panama Canal cuts across the Isthmus of Panama and avoids the long voyage around South America."
+  },
+  {
+   "id": "f10",
+   "difficulty": "easy",
+   "prompt": "Which river flows through the city of Paris?",
+   "answer": "Seine",
+   "options": [
+    "Seine",
+    "Loire",
+    "Rhine",
+    "Danube"
+   ],
+   "explanation": "The Seine flows through Paris on its way to the English Channel."
+  },
+  {
+   "id": "f11",
+   "difficulty": "easy",
+   "prompt": "Which river flows through the city of London?",
+   "answer": "River Thames",
+   "options": [
+    "River Thames",
+    "River Severn",
+    "River Mersey",
+    "River Trent"
+   ],
+   "explanation": "The Thames flows through London and into the North Sea."
+  },
+  {
+   "id": "f12",
+   "difficulty": "easy",
+   "prompt": "How many continents are there in the commonly taught seven-continent model?",
+   "answer": "7",
+   "options": [
+    "7",
+    "5",
+    "6",
+    "8"
+   ],
+   "explanation": "The seven continents are Africa, Antarctica, Asia, Europe, North America, Oceania (Australia) and South America. Other models count five or six."
+  },
+  {
+   "id": "f13",
+   "difficulty": "easy",
+   "prompt": "How many oceans does the commonly used five-ocean model recognise?",
+   "answer": "5",
+   "options": [
+    "5",
+    "3",
+    "4",
+    "7"
+   ],
+   "explanation": "The five oceans are the Pacific, Atlantic, Indian, Southern (Antarctic) and Arctic."
+  },
+  {
+   "id": "f14",
+   "difficulty": "easy",
+   "prompt": "Which country contains most of the Amazon Rainforest?",
+   "answer": "Brazil",
+   "options": [
+    "Brazil",
+    "Peru",
+    "Colombia",
+    "Venezuela"
+   ],
+   "explanation": "Roughly 60 percent of the Amazon rainforest lies in Brazil. The rest spreads across eight other countries and French Guiana."
+  },
+  {
+   "id": "f15",
+   "difficulty": "easy",
+   "prompt": "Which is the largest country in the world by area?",
+   "answer": "Russia",
+   "options": [
+    "Russia",
+    "Canada",
+    "China",
+    "United States"
+   ],
+   "explanation": "Russia covers about 17.1 million square kilometres, spanning eastern Europe and northern Asia."
+  },
+  {
+   "id": "f16",
+   "difficulty": "easy",
+   "prompt": "Which is the smallest country in the world by area?",
+   "answer": "Vatican City",
+   "options": [
+    "Vatican City",
+    "Monaco",
+    "San Marino",
+    "Liechtenstein"
+   ],
+   "explanation": "Vatican City covers roughly 0.44 square kilometres, making it the smallest sovereign state."
+  },
+  {
+   "id": "f17",
+   "difficulty": "easy",
+   "prompt": "Which is the largest country in South America by area?",
+   "answer": "Brazil",
+   "options": [
+    "Brazil",
+    "Argentina",
+    "Peru",
+    "Colombia"
+   ],
+   "explanation": "Brazil covers about 8.5 million square kilometres, nearly half of South America."
+  },
+  {
+   "id": "f18",
+   "difficulty": "easy",
+   "prompt": "Which US state is the largest by area?",
+   "answer": "Alaska",
+   "options": [
+    "Alaska",
+    "Texas",
+    "California",
+    "Montana"
+   ],
+   "explanation": "Alaska covers about 1.7 million square kilometres, more than twice the area of Texas."
+  },
+  {
+   "id": "f19",
+   "difficulty": "easy",
+   "prompt": "Roughly what percentage of Earth's surface is covered by water?",
+   "answer": "About 71%",
+   "options": [
+    "About 71%",
+    "About 51%",
+    "About 61%",
+    "About 81%"
+   ],
+   "explanation": "About 71 percent of Earth's surface is water, mostly in the oceans."
+  },
+  {
+   "id": "f20",
+   "difficulty": "medium",
+   "prompt": "Which is the longest mountain range above sea level?",
+   "answer": "Andes",
+   "options": [
+    "Andes",
+    "Rocky Mountains",
+    "Himalayas",
+    "Alps"
+   ],
+   "explanation": "The Andes run about 7,000 kilometres along the western edge of South America."
+  },
+  {
+   "id": "f21",
+   "difficulty": "medium",
+   "prompt": "Which mountain range is traditionally regarded as part of the boundary between Europe and Asia?",
+   "answer": "Ural Mountains",
+   "options": [
+    "Ural Mountains",
+    "Carpathian Mountains",
+    "Pyrenees",
+    "Atlas Mountains"
+   ],
+   "explanation": "The Ural Mountains in Russia run roughly north to south and are the conventional eastern edge of Europe."
+  },
+  {
+   "id": "f22",
+   "difficulty": "medium",
+   "prompt": "Which waterfall is the tallest in the world?",
+   "answer": "Angel Falls",
+   "options": [
+    "Angel Falls",
+    "Niagara Falls",
+    "Victoria Falls",
+    "Iguazu Falls"
+   ],
+   "explanation": "Angel Falls in Venezuela drops about 979 metres, with an uninterrupted fall of about 807 metres."
+  },
+  {
+   "id": "f23",
+   "difficulty": "medium",
+   "prompt": "Which is the deepest known part of Earth's oceans?",
+   "answer": "Mariana Trench",
+   "options": [
+    "Mariana Trench",
+    "Puerto Rico Trench",
+    "Java Trench",
+    "Tonga Trench"
+   ],
+   "explanation": "The Challenger Deep in the Mariana Trench, in the western Pacific, reaches roughly 10,900 metres below sea level."
+  },
+  {
+   "id": "f24",
+   "difficulty": "medium",
+   "prompt": "Which is the largest freshwater lake in the world by surface area?",
+   "answer": "Lake Superior",
+   "options": [
+    "Lake Superior",
+    "Lake Victoria",
+    "Lake Baikal",
+    "Lake Michigan"
+   ],
+   "explanation": "Lake Superior covers about 82,000 square kilometres. Lake Baikal holds more water by volume."
+  },
+  {
+   "id": "f25",
+   "difficulty": "medium",
+   "prompt": "Which strait separates Spain from Morocco and links the Atlantic Ocean with the Mediterranean Sea?",
+   "answer": "Strait of Gibraltar",
+   "options": [
+    "Strait of Gibraltar",
+    "Strait of Hormuz",
+    "Bosphorus",
+    "Strait of Malacca"
+   ],
+   "explanation": "The Strait of Gibraltar is only about 14 kilometres wide at its narrowest point."
+  },
+  {
+   "id": "f26",
+   "difficulty": "medium",
+   "prompt": "Which ocean lies between Africa and Australia, south of Asia?",
+   "answer": "Indian Ocean",
+   "options": [
+    "Indian Ocean",
+    "Atlantic Ocean",
+    "Pacific Ocean",
+    "Southern Ocean"
+   ],
+   "explanation": "The Indian Ocean is the third-largest ocean and is bordered by Africa, Asia, Australia and the Southern Ocean."
+  },
+  {
+   "id": "f27",
+   "difficulty": "medium",
+   "prompt": "Which is the longest river in Asia?",
+   "answer": "Yangtze",
+   "options": [
+    "Yangtze",
+    "Ganges",
+    "Mekong",
+    "Indus"
+   ],
+   "explanation": "The Yangtze in China is about 6,300 kilometres long and is the longest river in Asia."
+  },
+  {
+   "id": "f28",
+   "difficulty": "medium",
+   "prompt": "Which river flows through the city of Baghdad?",
+   "answer": "Tigris",
+   "options": [
+    "Tigris",
+    "Euphrates",
+    "Jordan",
+    "Nile"
+   ],
+   "explanation": "Baghdad lies on the Tigris, which flows through Iraq and joins the Euphrates before reaching the Persian Gulf."
+  },
+  {
+   "id": "f29",
+   "difficulty": "medium",
+   "prompt": "Which river forms much of the border between the United States and Mexico?",
+   "answer": "Rio Grande",
+   "options": [
+    "Rio Grande",
+    "Colorado River",
+    "Mississippi River",
+    "Columbia River"
+   ],
+   "explanation": "The Rio Grande marks about 2,000 kilometres of the border between Texas and Mexico."
+  },
+  {
+   "id": "f30",
+   "difficulty": "medium",
+   "prompt": "Which desert covers much of southern Mongolia and northern China?",
+   "answer": "Gobi Desert",
+   "options": [
+    "Gobi Desert",
+    "Thar Desert",
+    "Taklamakan Desert",
+    "Sahara"
+   ],
+   "explanation": "The Gobi is a large cold desert in East Asia, known for its rocky terrain and dramatic temperature swings."
+  },
+  {
+   "id": "f31",
+   "difficulty": "medium",
+   "prompt": "Which desert in Chile is often described as the driest non-polar place on Earth?",
+   "answer": "Atacama Desert",
+   "options": [
+    "Atacama Desert",
+    "Namib Desert",
+    "Mojave Desert",
+    "Patagonian Desert"
+   ],
+   "explanation": "Some weather stations in the Atacama have gone years without measurable rain."
+  },
+  {
+   "id": "f32",
+   "difficulty": "medium",
+   "prompt": "Which is the largest island country in the world by area?",
+   "answer": "Indonesia",
+   "options": [
+    "Indonesia",
+    "Japan",
+    "Philippines",
+    "Madagascar"
+   ],
+   "explanation": "Indonesia covers about 1.9 million square kilometres across more than 17,000 islands."
+  },
+  {
+   "id": "f33",
+   "difficulty": "medium",
+   "prompt": "Mount Kilimanjaro, the highest mountain in Africa, is located in which country?",
+   "answer": "Tanzania",
+   "options": [
+    "Tanzania",
+    "Kenya",
+    "Uganda",
+    "Ethiopia"
+   ],
+   "explanation": "Kilimanjaro is a dormant volcano in northeastern Tanzania, close to the border with Kenya."
+  },
+  {
+   "id": "f34",
+   "difficulty": "medium",
+   "prompt": "Which line of latitude lies about 23.5 degrees north of the Equator?",
+   "answer": "Tropic of Cancer",
+   "options": [
+    "Tropic of Cancer",
+    "Tropic of Capricorn",
+    "Arctic Circle",
+    "Antarctic Circle"
+   ],
+   "explanation": "The Tropic of Cancer marks the northernmost latitude where the Sun can appear directly overhead."
+  },
+  {
+   "id": "f35",
+   "difficulty": "medium",
+   "prompt": "What name is given to the supercontinent that existed about 300 million years ago?",
+   "answer": "Pangaea",
+   "options": [
+    "Pangaea",
+    "Gondwana",
+    "Laurasia",
+    "Rodinia"
+   ],
+   "explanation": "Pangaea began to break apart around 200 million years ago, forming the continents we know today."
+  },
+  {
+   "id": "f36",
+   "difficulty": "medium",
+   "prompt": "Which country has the longest coastline in the world?",
+   "answer": "Canada",
+   "options": [
+    "Canada",
+    "Russia",
+    "Indonesia",
+    "Australia"
+   ],
+   "explanation": "Canada's coastline, including its many islands, is more than 200,000 kilometres long."
+  },
+  {
+   "id": "f37",
+   "difficulty": "medium",
+   "prompt": "Which two countries share the longest international land border in the world?",
+   "answer": "Canada and the United States",
+   "options": [
+    "Canada and the United States",
+    "Russia and China",
+    "Argentina and Chile",
+    "India and Bangladesh"
+   ],
+   "explanation": "The Canada-United States border is about 8,900 kilometres long, including the border with Alaska."
+  },
+  {
+   "id": "f38",
+   "difficulty": "medium",
+   "prompt": "Which is the largest lake in Africa by surface area?",
+   "answer": "Lake Victoria",
+   "options": [
+    "Lake Victoria",
+    "Lake Tanganyika",
+    "Lake Malawi",
+    "Lake Chad"
+   ],
+   "explanation": "Lake Victoria, shared by Uganda, Kenya and Tanzania, covers about 59,900 square kilometres."
+  },
+  {
+   "id": "f39",
+   "difficulty": "medium",
+   "prompt": "Which is the highest mountain in South America?",
+   "answer": "Aconcagua",
+   "options": [
+    "Aconcagua",
+    "Chimborazo",
+    "Huascaran",
+    "Ojos del Salado"
+   ],
+   "explanation": "Aconcagua in Argentina rises to about 6,961 metres and is the highest peak outside Asia."
+  },
+  {
+   "id": "f40",
+   "difficulty": "medium",
+   "prompt": "Which is the highest mountain in Africa?",
+   "answer": "Mount Kilimanjaro",
+   "options": [
+    "Mount Kilimanjaro",
+    "Mount Kenya",
+    "Mount Stanley",
+    "Mount Meru"
+   ],
+   "explanation": "Kilimanjaro's Kibo peak, Uhuru Peak, rises to about 5,895 metres."
+  },
+  {
+   "id": "f41",
+   "difficulty": "medium",
+   "prompt": "Which sea is bordered by Russia, Kazakhstan, Turkmenistan, Iran and Azerbaijan?",
+   "answer": "Caspian Sea",
+   "options": [
+    "Caspian Sea",
+    "Black Sea",
+    "Aral Sea",
+    "Red Sea"
+   ],
+   "explanation": "The Caspian Sea is the world's largest inland body of water."
+  },
+  {
+   "id": "f42",
+   "difficulty": "medium",
+   "prompt": "Which is the smallest continent by land area?",
+   "answer": "Australia (Oceania)",
+   "options": [
+    "Australia (Oceania)",
+    "Europe",
+    "Antarctica",
+    "South America"
+   ],
+   "explanation": "Australia is the smallest continent, at about 8.5 million square kilometres. Europe has about 10 million."
+  },
+  {
+   "id": "f43",
+   "difficulty": "hard",
+   "prompt": "Which continent has the most sovereign countries?",
+   "answer": "Africa",
+   "options": [
+    "Africa",
+    "Asia",
+    "Europe",
+    "South America"
+   ],
+   "explanation": "Africa has 54 sovereign countries, more than any other continent."
+  },
+  {
+   "id": "f44",
+   "difficulty": "hard",
+   "prompt": "Which is the largest country in Africa by area?",
+   "answer": "Algeria",
+   "options": [
+    "Algeria",
+    "Democratic Republic of the Congo",
+    "Sudan",
+    "Libya"
+   ],
+   "explanation": "Algeria became Africa's largest country in 2011, after South Sudan separated from Sudan."
+  },
+  {
+   "id": "f45",
+   "difficulty": "hard",
+   "prompt": "Which is the longest river in the United States?",
+   "answer": "Missouri River",
+   "options": [
+    "Missouri River",
+    "Mississippi River",
+    "Colorado River",
+    "Yukon River"
+   ],
+   "explanation": "The Missouri River is about 3,770 kilometres long and is a tributary of the Mississippi."
+  },
+  {
+   "id": "f46",
+   "difficulty": "hard",
+   "prompt": "Which is the highest mountain in North America?",
+   "answer": "Denali",
+   "options": [
+    "Denali",
+    "Mount Logan",
+    "Mount Whitney",
+    "Pico de Orizaba"
+   ],
+   "explanation": "Denali in Alaska, formerly called Mount McKinley, rises to about 6,190 metres."
+  },
+  {
+   "id": "f47",
+   "difficulty": "hard",
+   "prompt": "Which is the longest river in Europe?",
+   "answer": "Volga",
+   "options": [
+    "Volga",
+    "Danube",
+    "Rhine",
+    "Dnieper"
+   ],
+   "explanation": "The Volga in Russia is about 3,530 kilometres long and flows into the Caspian Sea."
+  },
+  {
+   "id": "f48",
+   "difficulty": "hard",
+   "prompt": "Which British district is crossed by the Prime Meridian (0 degrees longitude)?",
+   "answer": "Greenwich",
+   "options": [
+    "Greenwich",
+    "Westminster",
+    "Canary Wharf",
+    "Kensington"
+   ],
+   "explanation": "The Prime Meridian passes through the Royal Observatory in Greenwich, London."
+  },
+  {
+   "id": "f49",
+   "difficulty": "hard",
+   "prompt": "Which body of water borders the lowest land surface on Earth?",
+   "answer": "Dead Sea",
+   "options": [
+    "Dead Sea",
+    "Caspian Sea",
+    "Lake Eyre",
+    "Salton Sea"
+   ],
+   "explanation": "The shore of the Dead Sea, between Israel, Jordan and the West Bank, lies more than 430 metres below sea level."
+  },
+  {
+   "id": "f50",
+   "difficulty": "hard",
+   "prompt": "Which Australian state lies beside most of the Great Barrier Reef?",
+   "answer": "Queensland",
+   "options": [
+    "Queensland",
+    "New South Wales",
+    "Western Australia",
+    "Victoria"
+   ],
+   "explanation": "The Great Barrier Reef stretches for about 2,300 kilometres along the coast of Queensland."
+  },
+  {
+   "id": "f51",
+   "difficulty": "hard",
+   "prompt": "Which country has the largest population as of recent United Nations estimates?",
+   "answer": "India",
+   "options": [
+    "India",
+    "China",
+    "United States",
+    "Indonesia"
+   ],
+   "explanation": "India overtook China in 2023 according to United Nations estimates, so this answer reflects the situation since then."
+  }
+ ]
+}

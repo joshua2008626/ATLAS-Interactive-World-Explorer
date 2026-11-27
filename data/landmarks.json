@@ -1,0 +1,128 @@
+{
+ "FRA": [
+  {
+   "name": "Eiffel Tower",
+   "country": "France",
+   "description": "A wrought-iron tower in Paris, completed in 1889 for the World's Fair."
+  }
+ ],
+ "CHN": [
+  {
+   "name": "Great Wall of China",
+   "country": "China",
+   "description": "A series of fortifications built across northern China over many centuries."
+  }
+ ],
+ "IND": [
+  {
+   "name": "Taj Mahal",
+   "country": "India",
+   "description": "An ivory-white marble mausoleum in Agra, completed around 1653."
+  }
+ ],
+ "PER": [
+  {
+   "name": "Machu Picchu",
+   "country": "Peru",
+   "description": "A 15th-century Inca citadel high in the Andes."
+  }
+ ],
+ "EGY": [
+  {
+   "name": "Pyramids of Giza",
+   "country": "Egypt",
+   "description": "Ancient royal tombs near Cairo, built around 2600 to 2500 BC."
+  }
+ ],
+ "ITA": [
+  {
+   "name": "Colosseum",
+   "country": "Italy",
+   "description": "An amphitheatre in Rome that opened in AD 80."
+  }
+ ],
+ "USA": [
+  {
+   "name": "Statue of Liberty",
+   "country": "United States",
+   "description": "A copper statue on Liberty Island in New York Harbor, dedicated in 1886."
+  }
+ ],
+ "AUS": [
+  {
+   "name": "Sydney Opera House",
+   "country": "Australia",
+   "description": "A performing arts centre with sail-like shells, opened in 1973."
+  }
+ ],
+ "JOR": [
+  {
+   "name": "Petra",
+   "country": "Jordan",
+   "description": "A rock-cut city carved by the Nabataeans in southern Jordan."
+  }
+ ],
+ "BRA": [
+  {
+   "name": "Christ the Redeemer",
+   "country": "Brazil",
+   "description": "A statue overlooking Rio de Janeiro, completed in 1931."
+  }
+ ],
+ "KHM": [
+  {
+   "name": "Angkor Wat",
+   "country": "Cambodia",
+   "description": "A 12th-century temple complex, often described as the largest religious monument in the world."
+  }
+ ],
+ "GRC": [
+  {
+   "name": "Parthenon",
+   "country": "Greece",
+   "description": "A temple on the Acropolis of Athens, built in the 5th century BC."
+  }
+ ],
+ "MEX": [
+  {
+   "name": "Chichén Itzá",
+   "country": "Mexico",
+   "description": "A Maya city on the Yucatán Peninsula, known for the pyramid El Castillo."
+  }
+ ],
+ "TUR": [
+  {
+   "name": "Hagia Sophia",
+   "country": "Türkiye",
+   "description": "A building in Istanbul that was first completed as a cathedral in AD 537."
+  }
+ ],
+ "RUS": [
+  {
+   "name": "Saint Basil's Cathedral",
+   "country": "Russia",
+   "description": "A colourful cathedral on Red Square in Moscow, built between 1555 and 1561."
+  }
+ ],
+ "GBR": [
+  {
+   "name": "Stonehenge",
+   "country": "United Kingdom",
+   "description": "A prehistoric ring of standing stones in Wiltshire, England."
+  }
+ ],
+ "JPN": [
+  {
+   "name": "Mount Fuji",
+   "country": "Japan",
+   "description": "Japan's highest mountain at 3,776 metres, a sacred volcano."
+  }
+ ],
+ "ZAF": [
+  {
+   "name": "Table Mountain",
+   "country": "South Africa",
+   "description": "A flat-topped mountain overlooking Cape Town."
+  }
+ ]
+}

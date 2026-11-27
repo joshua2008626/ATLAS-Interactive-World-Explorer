@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "notes": "Achievements unlock only from recorded activity (explored countries, finished quizzes, completed lessons). 'metric' names a counter computed in js/achievements.js.",
+  "achievements": [
+    { "id": "first-discovery", "title": "First Discovery", "description": "Mark your first country as explored.", "icon": "compass", "metric": "explored", "target": 1 },
+    { "id": "world-explorer", "title": "World Explorer", "description": "Mark 50 countries as explored.", "icon": "globe", "metric": "explored", "target": 50 },
+    { "id": "continent-collector", "title": "Continent Collector", "description": "Explore at least one country on every continent in the dataset that has countries.", "icon": "map", "metric": "continentsExplored", "target": "allContinents" },
+    { "id": "flag-master", "title": "Flag Master", "description": "Score 80% or more in a Guess the Flag quiz of at least 10 questions.", "icon": "flag", "metric": "quizPass", "category": "flag", "minPercent": 80, "minQuestions": 10, "target": 1 },
+    { "id": "capital-expert", "title": "Capital Expert", "description": "Score 80% or more in a Capital Challenge quiz of at least 10 questions.", "icon": "landmark", "metric": "quizPass", "category": "capital", "minPercent": 80, "minQuestions": 10, "target": 1 },
+    { "id": "quiz-specialist", "title": "Quiz Specialist", "description": "Finish 10 quizzes.", "icon": "trophy", "metric": "quizzes", "target": 10 },
+    { "id": "geography-champion", "title": "Geography Champion", "description": "Earn 1,000 quiz points in total.", "icon": "award", "metric": "points", "target": 1000 },
+    { "id": "scholar", "title": "Scholar", "description": "Complete 6 Learning Hub topics.", "icon": "book-open", "metric": "topics", "target": 6 }
+  ]
+}

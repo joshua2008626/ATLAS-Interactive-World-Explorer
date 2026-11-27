@@ -1,0 +1,1424 @@
+{
+ "version": 1,
+ "updated": "2026-11-25",
+ "notes": "Educational content written for ATLAS from widely documented geography. Figures are rounded and approximate; sources differ. Please spot-check before publishing.",
+ "topics": [
+  {
+   "id": "continents",
+   "title": "The Seven Continents",
+   "icon": "globe",
+   "summary": "How the land of Earth is divided, which continent is biggest, and why the count is a convention.",
+   "intro": "A continent is a very large landmass. People have used different ways of dividing the world's land into continents, so the number you learn depends on where and when you went to school. The seven-continent model is the one ATLAS uses.",
+   "sections": [
+    {
+     "heading": "How many continents are there?",
+     "body": [
+      "The model taught in most English-speaking countries counts seven continents: Africa, Antarctica, Asia, Europe, North America, Oceania (often called Australia) and South America. Other traditions join North and South America into one American continent, or treat Europe and Asia as a single continent, Eurasia.",
+      "No single scientific body settles the question, so the number is a convention. What matters is knowing which model a source is using."
+     ]
+    },
+    {
+     "heading": "Size and population",
+     "body": [
+      "Asia is by far the largest continent, with about 44.6 million square kilometres, and roughly 60 percent of the world's people live there. Africa is second in area and has the fastest-growing population. Oceania is the smallest by land area.",
+      "Antarctica is the fifth largest continent by area but has no permanent residents. Only researchers and support staff live there, and they rotate in and out of the research stations."
+     ]
+    },
+    {
+     "heading": "Where one continent ends and another begins",
+     "body": [
+      "Continental boundaries follow conventions. Europe and Asia are usually separated by the Ural Mountains, the Ural River and the Caucasus. The Suez Canal is the usual dividing line between Africa and Asia, and North and South America meet at the Isthmus of Panama.",
+      "Because of these conventions, a few countries such as Russia, Türkiye, Egypt and Kazakhstan lie in two continents. ATLAS gives each country a single continent, so treat that label as a simplification."
+     ]
+    }
+   ],
+   "viz": [
+    {
+     "type": "bars",
+     "title": "Continents by area",
+     "unit": "million km²",
+     "caption": "Approximate figures. The Oceania value refers to the Australian continental region.",
+     "items": [
+      {
+       "label": "Asia",
+       "value": 44.6
+      },
+      {
+       "label": "Africa",
+       "value": 30.4
+      },
+      {
+       "label": "North America",
+       "value": 24.7
+      },
+      {
+       "label": "South America",
+       "value": 17.8
+      },
+      {
+       "label": "Antarctica",
+       "value": 14.2
+      },
+      {
+       "label": "Europe",
+       "value": 10.2
+      },
+      {
+       "label": "Oceania",
+       "value": 8.5
+      }
+     ]
+    }
+   ],
+   "facts": [
+    "Asia holds about 60% of the world's people.",
+    "Africa has 54 sovereign countries, more than any other continent.",
+    "Antarctica has no countries and no permanent population. The Antarctic Treaty reserves it for peaceful scientific work.",
+    "In the seven-continent model, North America includes Central America and the Caribbean.",
+    "Russia and Türkiye span both Europe and Asia.",
+    "Oceania is the smallest continent by land area."
+   ],
+   "takeaways": [
+    "The seven-continent model is a convention, not a scientific fact.",
+    "Asia is the largest continent by area and population. Oceania is the smallest by land area.",
+    "Some countries lie across a continental boundary, so a single continent label is a simplification."
+   ],
+   "check": [
+    {
+     "prompt": "Which continent has the largest area?",
+     "answer": "Asia",
+     "options": [
+      "Asia",
+      "Africa",
+      "North America",
+      "Antarctica"
+     ],
+     "explanation": "Asia covers about 44.6 million km², more than any other continent."
+    },
+    {
+     "prompt": "Which continent has no permanent residents?",
+     "answer": "Antarctica",
+     "options": [
+      "Antarctica",
+      "Oceania",
+      "Europe",
+      "South America"
+     ],
+     "explanation": "Only research station staff live in Antarctica, and they stay temporarily."
+    },
+    {
+     "prompt": "Which continent has the most sovereign countries?",
+     "answer": "Africa",
+     "options": [
+      "Africa",
+      "Asia",
+      "Europe",
+      "South America"
+     ],
+     "explanation": "Africa has 54 sovereign countries."
+    }
+   ]
+  },
+  {
+   "id": "oceans",
+   "title": "The Five Oceans",
+   "icon": "waves",
+   "summary": "The Pacific, Atlantic, Indian, Southern and Arctic oceans: size, depth, currents and why they matter.",
+   "intro": "Oceans cover about 71 percent of Earth's surface and hold about 97 percent of its water. They form one connected world ocean that is divided by convention into named basins.",
+   "sections": [
+    {
+     "heading": "The five oceans",
+     "body": [
+      "The Pacific, Atlantic, Indian, Southern (Antarctic) and Arctic are the five named oceans. Some authorities, including National Geographic since 2021, recognise the Southern Ocean around Antarctica as the fifth ocean, so older sources often list only four.",
+      "The Pacific is the largest and deepest. It is bigger than all of Earth's land put together. The Arctic is the smallest and shallowest, and much of its surface freezes in winter."
+     ]
+    },
+    {
+     "heading": "Depth and currents",
+     "body": [
+      "The average depth of the ocean is about 3,700 metres. The deepest known point, Challenger Deep in the Mariana Trench in the western Pacific, is roughly 10,900 metres below the surface, deeper than Mount Everest is tall.",
+      "Winds drive surface currents such as the Gulf Stream, which carries warm water towards the poles and cool water towards the tropics. Differences in temperature and saltiness drive slow deep currents that circulate water around the whole planet over centuries."
+     ]
+    },
+    {
+     "heading": "Why oceans matter",
+     "body": [
+      "Oceans absorb heat and carbon dioxide, which moderates the climate. Microscopic plankton produce a large share of the oxygen in the atmosphere, and the oceans supply food and carry most of the world's trade by volume.",
+      "Sea water is about 3.5 percent salt on average, which is why it is undrinkable without treatment and why oceans freeze at a slightly lower temperature than fresh water."
+     ]
+    }
+   ],
+   "viz": [
+    {
+     "type": "bars",
+     "title": "Oceans by area",
+     "unit": "million km²",
+     "caption": "Approximate. Figures differ between sources, depending on whether marginal seas are counted.",
+     "items": [
+      {
+       "label": "Pacific",
+       "value": 165
+      },
+      {
+       "label": "Atlantic",
+       "value": 106
+      },
+      {
+       "label": "Indian",
+       "value": 70
+      },
+      {
+       "label": "Southern",
+       "value": 20
+      },
+      {
+       "label": "Arctic",
+       "value": 14
+      }
+     ]
+    }
+   ],
+   "facts": [
+    "The Pacific Ocean covers about a third of Earth's surface.",
+    "The Arctic is the smallest and shallowest ocean.",
+    "The Atlantic is slowly widening by a few centimetres a year as the Mid-Atlantic Ridge spreads.",
+    "The Pacific is ringed by volcanoes and earthquake zones known as the Ring of Fire.",
+    "The Indian Ocean is the warmest ocean and has seasonal monsoon winds that reverse direction."
+   ],
+   "takeaways": [
+    "The five oceans are one connected body of water divided by convention.",
+    "The Pacific is largest and deepest. The Arctic is smallest and shallowest.",
+    "Ocean currents move heat around the planet and shape regional climates."
+   ],
+   "check": [
+    {
+     "prompt": "Which is the largest ocean?",
+     "answer": "Pacific Ocean",
+     "options": [
+      "Pacific Ocean",
+      "Atlantic Ocean",
+      "Indian Ocean",
+      "Arctic Ocean"
+     ],
+     "explanation": "The Pacific is the largest and deepest ocean."
+    },
+    {
+     "prompt": "Which ocean surrounds Antarctica?",
+     "answer": "Southern Ocean",
+     "options": [
+      "Southern Ocean",
+      "Arctic Ocean",
+      "Indian Ocean",
+      "Atlantic Ocean"
+     ],
+     "explanation": "The Southern Ocean encircles Antarctica."
+    },
+    {
+     "prompt": "The deepest known point of the oceans, Challenger Deep, lies in which trench?",
+     "answer": "Mariana Trench",
+     "options": [
+      "Mariana Trench",
+      "Puerto Rico Trench",
+      "Java Trench",
+      "Tonga Trench"
+     ],
+     "explanation": "Challenger Deep is in the Mariana Trench, in the western Pacific."
+    }
+   ]
+  },
+  {
+   "id": "mountains",
+   "title": "Major Mountain Ranges",
+   "icon": "mountain",
+   "summary": "How mountains form, the great ranges of each continent and the highest peaks.",
+   "intro": "Mountains rise where Earth's crust is pushed, folded, broken or built up by volcanoes. Most of the world's great ranges lie along the edges of tectonic plates.",
+   "sections": [
+    {
+     "heading": "How mountains form",
+     "body": [
+      "Fold mountains such as the Himalayas and the Alps form when two plates collide and the crust crumples upwards. Volcanic mountains, such as Mount Fuji and Mount Kilimanjaro, are built from lava and ash. Fault-block mountains rise where blocks of crust are lifted along cracks.",
+      "Mountains are slowly worn down by ice, water and wind. Older ranges such as the Appalachians are lower and more rounded than young ranges such as the Himalayas."
+     ]
+    },
+    {
+     "heading": "Great ranges of the world",
+     "body": [
+      "The Himalayas and the neighbouring Karakoram in Asia contain all 14 peaks higher than 8,000 metres. The Andes of South America form the longest continental range, about 7,000 kilometres long. The Rocky Mountains stretch through western North America, and the Alps cross central Europe.",
+      "Other well-known ranges include the Urals, a traditional boundary between Europe and Asia, the Atlas Mountains of North Africa and the Great Dividing Range of eastern Australia."
+     ]
+    },
+    {
+     "heading": "Measuring height",
+     "body": [
+      "Height is normally measured above sea level, which makes Mount Everest the highest at 8,849 metres. Measured from base to summit, Mauna Kea in Hawaii is taller, because most of it lies below the sea. Measured from the centre of the Earth, the summit of Chimborazo in Ecuador is farthest out, because Earth bulges at the equator."
+     ]
+    }
+   ],
+   "viz": [
+    {
+     "type": "bars",
+     "title": "Highest peak on each continent",
+     "unit": "metres",
+     "caption": "Elbrus is used for Europe by the usual Caucasus convention, and Puncak Jaya for Oceania. The highest peak in mainland Australia is Mount Kosciuszko at 2,228 m.",
+     "items": [
+      {
+       "label": "Everest (Asia)",
+       "value": 8849
+      },
+      {
+       "label": "Aconcagua (South America)",
+       "value": 6961
+      },
+      {
+       "label": "Denali (North America)",
+       "value": 6190
+      },
+      {
+       "label": "Kilimanjaro (Africa)",
+       "value": 5895
+      },
+      {
+       "label": "Elbrus (Europe)",
+       "value": 5642
+      },
+      {
+       "label": "Vinson Massif (Antarctica)",
+       "value": 4892
+      },
+      {
+       "label": "Puncak Jaya (Oceania)",
+       "value": 4884
+      }
+     ]
+    }
+   ],
+   "facts": [
+    "K2, on the China–Pakistan border, is the second-highest mountain at 8,611 m.",
+    "The Andes are the longest continental mountain range above sea level.",
+    "Mont Blanc, at 4,806 m, is the highest peak in the Alps.",
+    "Mount Kilimanjaro is a dormant volcano and the highest free-standing mountain in the world.",
+    "Mauna Kea is taller than Everest when measured from its base on the ocean floor."
+   ],
+   "takeaways": [
+    "Most big mountain ranges form where tectonic plates collide.",
+    "The Himalayas contain Earth's highest peaks. The Andes are the longest range.",
+    "Height depends on where you measure from: sea level, base or Earth's centre."
+   ],
+   "check": [
+    {
+     "prompt": "Which range contains Mount Everest?",
+     "answer": "Himalayas",
+     "options": [
+      "Himalayas",
+      "Andes",
+      "Alps",
+      "Rocky Mountains"
+     ],
+     "explanation": "Everest is in the Himalayas, on the border of Nepal and China."
+    },
+    {
+     "prompt": "Which is the longest continental mountain range?",
+     "answer": "Andes",
+     "options": [
+      "Andes",
+      "Himalayas",
+      "Rocky Mountains",
+      "Alps"
+     ],
+     "explanation": "The Andes run about 7,000 km along South America's western edge."
+    },
+    {
+     "prompt": "Mount Kilimanjaro is an example of which kind of mountain?",
+     "answer": "Volcanic mountain",
+     "options": [
+      "Volcanic mountain",
+      "Fold mountain",
+      "Fault-block mountain",
+      "Coral mountain"
+     ],
+     "explanation": "Kilimanjaro is a volcano built from lava and ash."
+    }
+   ]
+  },
+  {
+   "id": "rivers",
+   "title": "Famous Rivers",
+   "icon": "droplets",
+   "summary": "The great rivers of the world, how rivers work and why measuring their length is tricky.",
+   "intro": "Rivers carry fresh water and sediment from high ground to the sea. Early civilisations grew up along the Nile, the Tigris and Euphrates, the Indus and the Yellow River because the water and fertile soil supported farming.",
+   "sections": [
+    {
+     "heading": "Parts of a river",
+     "body": [
+      "A river begins at a source and gathers water from smaller rivers called tributaries. The land that drains into one river system is its drainage basin, also called a watershed or catchment. At the mouth the river meets a sea or lake, often forming a wide estuary or a fan-shaped delta of deposited sediment."
+     ]
+    },
+    {
+     "heading": "Great rivers",
+     "body": [
+      "The Nile flows north through northeast Africa into the Mediterranean and is usually listed as the longest river, at roughly 6,650 kilometres. The Amazon in South America carries more water than any other river, about a fifth of all the river water that reaches the oceans. The Yangtze is the longest river in Asia and the Mississippi–Missouri is the longest in North America.",
+      "The Congo is the deepest river known, with depths of more than 200 metres in places. The Danube flows through or along the borders of ten countries, more than any other river in the world."
+     ]
+    },
+    {
+     "heading": "Why length is disputed",
+     "body": [
+      "Measuring a river depends on where you decide the source is and how you measure its winding path and delta. Because of this, the Nile and the Amazon are both claimed as the longest river, and published figures vary by several hundred kilometres. Treat lengths as approximate."
+     ]
+    }
+   ],
+   "viz": [
+    {
+     "type": "bars",
+     "title": "Longest rivers",
+     "unit": "km",
+     "caption": "Approximate lengths. Published figures differ depending on how source and mouth are defined.",
+     "items": [
+      {
+       "label": "Nile",
+       "value": 6650
+      },
+      {
+       "label": "Amazon",
+       "value": 6400
+      },
+      {
+       "label": "Yangtze",
+       "value": 6300
+      },
+      {
+       "label": "Mississippi–Missouri",
+       "value": 6275
+      },
+      {
+       "label": "Yellow River",
+       "value": 5464
+      },
+      {
+       "label": "Congo",
+       "value": 4700
+      },
+      {
+       "label": "Volga",
+       "value": 3530
+      },
+      {
+       "label": "Danube",
+       "value": 2850
+      },
+      {
+       "label": "Ganges",
+       "value": 2525
+      }
+     ]
+    }
+   ],
+   "facts": [
+    "The Amazon discharges more water than the next several largest rivers combined.",
+    "The Volga, in Russia, is the longest river in Europe.",
+    "The Nile is one of the few major rivers that flow north.",
+    "The Congo is the deepest river and crosses the equator twice.",
+    "The Danube passes through four capital cities: Vienna, Bratislava, Budapest and Belgrade."
+   ],
+   "takeaways": [
+    "A river system gathers water from a whole drainage basin.",
+    "The Nile and Amazon compete for longest river. The Amazon carries the most water.",
+    "River length figures are approximate because the source and mouth are hard to define."
+   ],
+   "check": [
+    {
+     "prompt": "Which river carries the largest volume of water?",
+     "answer": "Amazon",
+     "options": [
+      "Amazon",
+      "Nile",
+      "Congo",
+      "Yangtze"
+     ],
+     "explanation": "The Amazon discharges more water than any other river."
+    },
+    {
+     "prompt": "The land that drains into a river system is called its…",
+     "answer": "Drainage basin",
+     "options": [
+      "Drainage basin",
+      "Delta",
+      "Estuary",
+      "Meander"
+     ],
+     "explanation": "A drainage basin is also called a watershed or catchment."
+    },
+    {
+     "prompt": "Which European river passes through or borders ten countries?",
+     "answer": "Danube",
+     "options": [
+      "Danube",
+      "Rhine",
+      "Volga",
+      "Elbe"
+     ],
+     "explanation": "The Danube flows through or along ten countries."
+    }
+   ]
+  },
+  {
+   "id": "deserts",
+   "title": "Deserts of the World",
+   "icon": "sun",
+   "summary": "Hot, cold and coastal deserts, the biggest of them and how life survives there.",
+   "intro": "A desert is a region that receives very little precipitation, typically less than about 250 millimetres a year. Many deserts are hot, but a desert does not have to be hot or sandy.",
+   "sections": [
+    {
+     "heading": "Hot, cold and coastal deserts",
+     "body": [
+      "Hot deserts such as the Sahara, the Arabian Desert and the Sonoran Desert have high temperatures during the day. Cold deserts, such as the Gobi and Patagonia, have freezing winters. The polar regions are deserts too, because they get very little snowfall: Antarctica is the largest desert on Earth.",
+      "Coastal deserts such as the Atacama in Chile and the Namib in southwest Africa lie beside cold ocean currents. The cold water chills the air, which holds little moisture, so rain rarely falls."
+     ]
+    },
+    {
+     "heading": "What a desert looks like",
+     "body": [
+      "Sand dunes are the picture most people have of a desert, but they cover only a fraction of most deserts. Roughly a fifth of the Sahara is sand. The rest is rocky plateaus, gravel plains, dry river beds and mountains.",
+      "Temperatures can swing widely, because the dry air and clear skies let heat escape quickly after sunset. A hot desert can drop close to freezing at night."
+     ]
+    },
+    {
+     "heading": "Life in deserts",
+     "body": [
+      "Desert plants and animals have adapted to scarce water. Cacti store water in thick stems, camels can go long periods without drinking, and many animals are active only at dawn, dusk or night. People live in deserts around oases, where groundwater reaches the surface."
+     ]
+    }
+   ],
+   "viz": [
+    {
+     "type": "bars",
+     "title": "Largest deserts",
+     "unit": "million km²",
+     "caption": "Approximate. The Kalahari is semi-arid, and it is included because it is often described as a desert.",
+     "items": [
+      {
+       "label": "Antarctic",
+       "value": 14.2
+      },
+      {
+       "label": "Arctic",
+       "value": 13.9
+      },
+      {
+       "label": "Sahara",
+       "value": 9.2
+      },
+      {
+       "label": "Arabian",
+       "value": 2.3
+      },
+      {
+       "label": "Gobi",
+       "value": 1.3
+      },
+      {
+       "label": "Kalahari",
+       "value": 0.9
+      },
+      {
+       "label": "Atacama",
+       "value": 0.1
+      }
+     ]
+    }
+   ],
+   "facts": [
+    "The Sahara is almost as large as the United States.",
+    "Antarctica is the largest desert, and the Sahara is the largest hot desert.",
+    "The highest air temperature officially recorded, 56.7 °C, was in Death Valley, California, in 1913.",
+    "The Namib is one of the oldest deserts in the world.",
+    "Some weather stations in the Atacama have gone years without measurable rain."
+   ],
+   "takeaways": [
+    "A desert is defined by low precipitation, not by heat or sand.",
+    "The largest deserts are the polar ones, and the Sahara is the largest hot desert.",
+    "Desert life depends on water-saving adaptations and on oases."
+   ],
+   "check": [
+    {
+     "prompt": "Which is the largest desert on Earth?",
+     "answer": "Antarctic Desert",
+     "options": [
+      "Antarctic Desert",
+      "Sahara",
+      "Gobi",
+      "Arabian Desert"
+     ],
+     "explanation": "Antarctica receives very little precipitation, so it counts as a desert, and it is the largest."
+    },
+    {
+     "prompt": "What defines a desert?",
+     "answer": "Very low precipitation",
+     "options": [
+      "Very low precipitation",
+      "High temperatures",
+      "Sand dunes",
+      "Absence of all life"
+     ],
+     "explanation": "Deserts are defined by how little rain or snow they receive."
+    },
+    {
+     "prompt": "Which of these is a cold desert?",
+     "answer": "Gobi",
+     "options": [
+      "Gobi",
+      "Sahara",
+      "Arabian Desert",
+      "Sonoran Desert"
+     ],
+     "explanation": "The Gobi has freezing winters, unlike the hot Sahara, Arabian and Sonoran deserts."
+    }
+   ]
+  },
+  {
+   "id": "islands",
+   "title": "Islands and Archipelagos",
+   "icon": "map-pin",
+   "summary": "The largest islands, how islands form and the countries made of many islands.",
+   "intro": "An island is a piece of land smaller than a continent and surrounded by water. A group of islands is called an archipelago. Millions of people live on islands, and island nations include some of the largest and smallest countries in the world.",
+   "sections": [
+    {
+     "heading": "How islands form",
+     "body": [
+      "Continental islands, such as Great Britain and Sri Lanka, were once joined to a mainland and became separated when sea levels rose. Volcanic islands such as Iceland and Hawaii are built by eruptions. Coral atolls, such as those of the Maldives, are rings of coral that grew around sinking volcanoes."
+     ]
+    },
+    {
+     "heading": "Archipelagos and island nations",
+     "body": [
+      "Indonesia is the largest island country by area and is made up of more than 17,000 islands. The Philippines has about 7,600 islands, and Japan has thousands, though most of its people live on four main islands. The Maldives is a chain of coral atolls where the highest natural point is only a couple of metres above the sea.",
+      "Greenland is the largest island in the world. It is an autonomous territory of Denmark, not an independent country. Australia is treated as a continent rather than an island."
+     ]
+    },
+    {
+     "heading": "Island life",
+     "body": [
+      "Isolation allows unusual species to evolve. Madagascar's lemurs live nowhere else, and the Galápagos Islands inspired Charles Darwin's thinking about evolution. Low-lying islands face a special risk from rising sea levels and stronger storms."
+     ]
+    }
+   ],
+   "viz": [
+    {
+     "type": "bars",
+     "title": "Largest islands",
+     "unit": "thousand km²",
+     "caption": "Approximate areas.",
+     "items": [
+      {
+       "label": "Greenland",
+       "value": 2166
+      },
+      {
+       "label": "New Guinea",
+       "value": 786
+      },
+      {
+       "label": "Borneo",
+       "value": 748
+      },
+      {
+       "label": "Madagascar",
+       "value": 587
+      },
+      {
+       "label": "Baffin Island",
+       "value": 507
+      },
+      {
+       "label": "Sumatra",
+       "value": 443
+      },
+      {
+       "label": "Honshu",
+       "value": 226
+      },
+      {
+       "label": "Victoria Island",
+       "value": 217
+      },
+      {
+       "label": "Great Britain",
+       "value": 209
+      }
+     ]
+    }
+   ],
+   "facts": [
+    "Greenland is about three times the size of Texas but has a population of only tens of thousands.",
+    "Indonesia has more than 17,000 islands.",
+    "Iceland lies on the Mid-Atlantic Ridge and has many active volcanoes.",
+    "The Maldives has the lowest highest point of any country, at about 2.4 metres.",
+    "New Guinea is shared between Indonesia and Papua New Guinea."
+   ],
+   "takeaways": [
+    "Islands form from separated land, volcanoes or coral growth.",
+    "Greenland is the largest island, and Indonesia is the largest island country.",
+    "Islands are home to many unique species and are especially exposed to sea-level rise."
+   ],
+   "check": [
+    {
+     "prompt": "Which is the largest island in the world?",
+     "answer": "Greenland",
+     "options": [
+      "Greenland",
+      "Madagascar",
+      "Borneo",
+      "New Guinea"
+     ],
+     "explanation": "Greenland covers about 2.17 million km²."
+    },
+    {
+     "prompt": "What are ring-shaped coral islands called?",
+     "answer": "Atolls",
+     "options": [
+      "Atolls",
+      "Archipelagos",
+      "Fjords",
+      "Peninsulas"
+     ],
+     "explanation": "An atoll is a ring of coral around a lagoon."
+    },
+    {
+     "prompt": "Which country is made up of more than 17,000 islands?",
+     "answer": "Indonesia",
+     "options": [
+      "Indonesia",
+      "Japan",
+      "Philippines",
+      "Maldives"
+     ],
+     "explanation": "Indonesia is the largest island country and has over 17,000 islands."
+    }
+   ]
+  },
+  {
+   "id": "timezones",
+   "title": "World Time Zones",
+   "icon": "clock",
+   "summary": "Why the world has time zones, how UTC works and where the date line falls.",
+   "intro": "Earth rotates once about every 24 hours, so when it is noon in one place it is a different time somewhere else. Time zones let each region keep clock time that roughly matches the position of the Sun.",
+   "sections": [
+    {
+     "heading": "From longitude to hours",
+     "body": [
+      "A full turn of the Earth is 360 degrees, and it takes 24 hours, so the Sun appears to move across 15 degrees of longitude every hour. In theory each time zone is a band of 15 degrees. The reference is Coordinated Universal Time (UTC), which is based on the Prime Meridian passing through Greenwich in London.",
+      "Zones are written as an offset from UTC, for example UTC+9 for Japan or UTC−5 for New York in winter. The offsets in use range from UTC−12 to UTC+14."
+     ]
+    },
+    {
+     "heading": "Real zones are irregular",
+     "body": [
+      "Governments draw time zones to follow borders and convenience, so the real map is irregular. India uses UTC+5:30 and Nepal UTC+5:45, so some zones differ by half an hour or 45 minutes. China spans an area as wide as several zones but uses a single time, UTC+8, while Russia uses eleven.",
+      "Many countries move their clocks forward in summer for daylight saving time, while others, including India, China and Japan, do not."
+     ]
+    },
+    {
+     "heading": "The International Date Line",
+     "body": [
+      "The International Date Line roughly follows 180 degrees of longitude, with bends to keep countries together. Crossing it from west to east takes you back one calendar day, and crossing it from east to west moves you forward one day. Parts of Kiribati use UTC+14, which makes them among the first places to see each new day."
+     ]
+    }
+   ],
+   "viz": [
+    {
+     "type": "timezones",
+     "title": "Standard time offsets of well-known cities",
+     "caption": "Standard time, without daylight saving. Offsets are hours from UTC.",
+     "items": [
+      {
+       "label": "Los Angeles",
+       "offset": -8,
+       "text": "UTC−8"
+      },
+      {
+       "label": "New York",
+       "offset": -5,
+       "text": "UTC−5"
+      },
+      {
+       "label": "São Paulo",
+       "offset": -3,
+       "text": "UTC−3"
+      },
+      {
+       "label": "London",
+       "offset": 0,
+       "text": "UTC±0"
+      },
+      {
+       "label": "Cairo",
+       "offset": 2,
+       "text": "UTC+2"
+      },
+      {
+       "label": "Dubai",
+       "offset": 4,
+       "text": "UTC+4"
+      },
+      {
+       "label": "New Delhi",
+       "offset": 5.5,
+       "text": "UTC+5:30"
+      },
+      {
+       "label": "Kathmandu",
+       "offset": 5.75,
+       "text": "UTC+5:45"
+      },
+      {
+       "label": "Beijing",
+       "offset": 8,
+       "text": "UTC+8"
+      },
+      {
+       "label": "Tokyo",
+       "offset": 9,
+       "text": "UTC+9"
+      },
+      {
+       "label": "Sydney",
+       "offset": 10,
+       "text": "UTC+10"
+      },
+      {
+       "label": "Auckland",
+       "offset": 12,
+       "text": "UTC+12"
+      }
+     ]
+    }
+   ],
+   "facts": [
+    "The Sun crosses 15 degrees of longitude per hour.",
+    "UTC offsets in use run from UTC−12 to UTC+14.",
+    "Nepal uses UTC+5:45, one of the few 45-minute offsets.",
+    "China uses one time zone for the whole country.",
+    "Russia has eleven time zones."
+   ],
+   "takeaways": [
+    "Time zones come from the Earth's rotation: 15 degrees of longitude per hour.",
+    "Real zones follow borders, so some are offset by 30 or 45 minutes.",
+    "Crossing the International Date Line changes the calendar date."
+   ],
+   "check": [
+    {
+     "prompt": "How many degrees of longitude correspond to one hour of time?",
+     "answer": "15 degrees",
+     "options": [
+      "15 degrees",
+      "10 degrees",
+      "24 degrees",
+      "30 degrees"
+     ],
+     "explanation": "360 degrees divided by 24 hours gives 15 degrees per hour."
+    },
+    {
+     "prompt": "Which country uses a single time zone, UTC+8, across its whole territory?",
+     "answer": "China",
+     "options": [
+      "China",
+      "Russia",
+      "United States",
+      "Canada"
+     ],
+     "explanation": "China uses one official time for the whole country."
+    },
+    {
+     "prompt": "What does the abbreviation UTC refer to?",
+     "answer": "Coordinated Universal Time",
+     "options": [
+      "Coordinated Universal Time",
+      "Universal Time Calendar",
+      "Unified Terrestrial Clock",
+      "Uniform Time Code"
+     ],
+     "explanation": "UTC is the world's primary time standard."
+    }
+   ]
+  },
+  {
+   "id": "climate",
+   "title": "Climate Zones",
+   "icon": "thermometer",
+   "summary": "What shapes climate, how latitude divides the world and the main climate groups.",
+   "intro": "Weather is what the atmosphere is doing today. Climate is the typical pattern over many years, usually averaged over about 30 years. Climate zones group regions that share similar temperature and rainfall patterns.",
+   "sections": [
+    {
+     "heading": "What controls climate?",
+     "body": [
+      "Latitude is the biggest factor, because the Sun's rays hit the tropics more directly than the poles. Altitude matters too: air gets about 6.5 °C cooler for every 1,000 metres you climb. Distance from the sea, ocean currents, prevailing winds and mountains also shape climate. Mountains can create a rain shadow, where one side is wet and the far side is dry."
+     ]
+    },
+    {
+     "heading": "Bands of latitude",
+     "body": [
+      "The tropics lie between the Tropic of Cancer (23.5°N) and the Tropic of Capricorn (23.5°S) and are warm all year. The temperate zones lie between the tropics and the polar circles at 66.5°N and 66.5°S and have distinct seasons. Inside the polar circles, winters are long and cold, and the Sun does not set for part of the summer."
+     ]
+    },
+    {
+     "heading": "The Köppen climate groups",
+     "body": [
+      "The widely used Köppen system has five main groups. A is tropical, with rainforest, monsoon and savanna climates. B is dry, covering deserts and steppes. C is temperate, including Mediterranean, humid subtropical and oceanic climates. D is continental, with large temperature differences and cold winters. E is polar, covering tundra and ice caps.",
+      "Real climates change gradually from one zone to the next, and the boundaries on a map are simplifications."
+     ]
+    }
+   ],
+   "viz": [
+    {
+     "type": "bands",
+     "title": "Latitude zones",
+     "caption": "Band heights are proportional to the degrees of latitude they cover.",
+     "items": [
+      {
+       "label": "Arctic zone",
+       "range": "90°N to 66.5°N",
+       "degrees": 23.5
+      },
+      {
+       "label": "Northern temperate zone",
+       "range": "66.5°N to 23.5°N",
+       "degrees": 43
+      },
+      {
+       "label": "Tropics",
+       "range": "23.5°N to 23.5°S",
+       "degrees": 47
+      },
+      {
+       "label": "Southern temperate zone",
+       "range": "23.5°S to 66.5°S",
+       "degrees": 43
+      },
+      {
+       "label": "Antarctic zone",
+       "range": "66.5°S to 90°S",
+       "degrees": 23.5
+      }
+     ]
+    }
+   ],
+   "facts": [
+    "Climate is normally averaged over about 30 years.",
+    "Temperature falls about 6.5 °C for each 1,000 m of altitude.",
+    "Mediterranean climates occur on the west sides of continents at mid-latitudes, including California, central Chile and southwest Australia.",
+    "The Köppen system was devised by Wladimir Köppen in the late 19th and early 20th centuries and has been updated since.",
+    "Rainforests grow in the tropical zone near the equator."
+   ],
+   "takeaways": [
+    "Climate is the long-term average, while weather is day to day.",
+    "Latitude, altitude, oceans, winds and mountains all shape climate.",
+    "The Köppen system groups climates into tropical, dry, temperate, continental and polar."
+   ],
+   "check": [
+    {
+     "prompt": "Climate is usually measured as an average over about how many years?",
+     "answer": "30 years",
+     "options": [
+      "30 years",
+      "3 years",
+      "10 years",
+      "100 years"
+     ],
+     "explanation": "Climate averages are typically taken over about 30 years."
+    },
+    {
+     "prompt": "Which Köppen group is dominated by deserts and steppes?",
+     "answer": "Group B (dry)",
+     "options": [
+      "Group B (dry)",
+      "Group A (tropical)",
+      "Group C (temperate)",
+      "Group E (polar)"
+     ],
+     "explanation": "Group B covers dry climates."
+    },
+    {
+     "prompt": "Between which latitudes do the tropics lie?",
+     "answer": "23.5°N and 23.5°S",
+     "options": [
+      "23.5°N and 23.5°S",
+      "0° and 10°N",
+      "40°N and 40°S",
+      "66.5°N and 66.5°S"
+     ],
+     "explanation": "The tropics lie between the Tropic of Cancer and the Tropic of Capricorn."
+    }
+   ]
+  },
+  {
+   "id": "landmarks",
+   "title": "Famous World Landmarks",
+   "icon": "landmark",
+   "summary": "Monuments and natural wonders that define places, with the country and the story behind each.",
+   "intro": "Landmarks are places that people recognise and travel to see. Some are ancient monuments, some are modern buildings and some are natural wonders. Each tells you something about the people and the geography of its country.",
+   "sections": [
+    {
+     "heading": "Natural and built landmarks",
+     "body": [
+      "Built landmarks record what a society valued: tombs and temples, fortifications, cathedrals, towers and bridges. Natural landmarks, such as Mount Fuji or Table Mountain, become symbols because of their shape or their place in a culture.",
+      "UNESCO's World Heritage List protects more than 1,100 cultural and natural sites of outstanding universal value, and many of the landmarks below are on it."
+     ]
+    },
+    {
+     "heading": "Reading a landmark",
+     "body": [
+      "Ask where it is and why it is there. The Pyramids of Giza stand at the edge of the Nile valley, Machu Picchu sits high in the Andes, and Petra was built along a desert trade route. Location, materials and age tell you about climate, resources and history."
+     ]
+    }
+   ],
+   "viz": [
+    {
+     "type": "landmarks",
+     "title": "Landmarks around the world",
+     "caption": "Landmark records are bundled in data/landmarks.json. They also appear on each country's profile."
+    }
+   ],
+   "facts": [
+    "The Great Pyramid of Giza was built around 2560 BC and was the tallest human-made structure for thousands of years.",
+    "The Eiffel Tower was completed in 1889 for the World's Fair in Paris.",
+    "The Statue of Liberty was a gift from France and was dedicated in 1886.",
+    "The Taj Mahal in Agra was built by the Mughal emperor Shah Jahan as a tomb for his wife Mumtaz Mahal.",
+    "Machu Picchu is a 15th-century Inca site at about 2,400 metres above sea level."
+   ],
+   "takeaways": [
+    "Landmarks reflect the history, climate and resources of their region.",
+    "They can be built or natural, and many are protected as World Heritage Sites.",
+    "Knowing the country and era of a landmark helps you place it on the map."
+   ],
+   "check": [
+    {
+     "prompt": "In which Indian city is the Taj Mahal?",
+     "answer": "Agra",
+     "options": [
+      "Agra",
+      "Delhi",
+      "Jaipur",
+      "Mumbai"
+     ],
+     "explanation": "The Taj Mahal stands beside the Yamuna River in Agra."
+    },
+    {
+     "prompt": "Which civilisation built Machu Picchu?",
+     "answer": "The Inca",
+     "options": [
+      "The Inca",
+      "The Maya",
+      "The Aztecs",
+      "The Olmec"
+     ],
+     "explanation": "Machu Picchu was an Inca estate in the Peruvian Andes."
+    },
+    {
+     "prompt": "In which country are the Pyramids of Giza?",
+     "answer": "Egypt",
+     "options": [
+      "Egypt",
+      "Sudan",
+      "Jordan",
+      "Libya"
+     ],
+     "explanation": "The pyramids stand on the Giza plateau near Cairo."
+    }
+   ]
+  },
+  {
+   "id": "superlatives",
+   "title": "Geographic Superlatives",
+   "icon": "award",
+   "summary": "The biggest, highest, deepest and longest: records of the physical and human world.",
+   "intro": "Geographic records are fun to remember and useful for building a mental picture of the planet. Many records depend on a definition, such as what counts as a lake or where a river starts, so the notes explain the caveats.",
+   "sections": [
+    {
+     "heading": "Extremes of land and water",
+     "body": [
+      "Mount Everest is the highest mountain above sea level, and Challenger Deep in the Mariana Trench is the deepest known point in the ocean. The Dead Sea shore is the lowest dry land. Angel Falls in Venezuela is the tallest waterfall, and Lake Baikal in Russia is the deepest lake.",
+      "Records for length and area depend on definitions. The Nile is usually named the longest river, but the Amazon is a rival. The Caspian Sea is the largest lake by area, but it is salty, so Lake Superior is often named the largest freshwater lake by area."
+     ]
+    },
+    {
+     "heading": "Extremes of countries",
+     "body": [
+      "Russia is the largest country by area and Vatican City is the smallest. India is the most populous country, having passed China in 2023 according to United Nations estimates. Canada has the longest coastline, thanks to its many islands."
+     ]
+    }
+   ],
+   "viz": [
+    {
+     "type": "table",
+     "title": "Selected records",
+     "caption": "Approximate figures. Some records depend on the definition used.",
+     "columns": [
+      "Record",
+      "Holder",
+      "Figure"
+     ],
+     "rows": [
+      [
+       "Largest country by area",
+       "Russia",
+       "about 17.1 million km²"
+      ],
+      [
+       "Smallest country by area",
+       "Vatican City",
+       "about 0.44 km²"
+      ],
+      [
+       "Most populous country",
+       "India",
+       "about 1.4 billion people"
+      ],
+      [
+       "Highest mountain above sea level",
+       "Mount Everest",
+       "8,849 m"
+      ],
+      [
+       "Deepest known ocean point",
+       "Challenger Deep, Mariana Trench",
+       "about 10,900 m below sea level"
+      ],
+      [
+       "Longest river",
+       "Nile (Amazon disputed)",
+       "about 6,650 km"
+      ],
+      [
+       "Largest hot desert",
+       "Sahara",
+       "about 9.2 million km²"
+      ],
+      [
+       "Largest lake by area",
+       "Caspian Sea (salt lake)",
+       "about 371,000 km²"
+      ],
+      [
+       "Deepest lake",
+       "Lake Baikal",
+       "about 1,640 m"
+      ],
+      [
+       "Tallest waterfall",
+       "Angel Falls, Venezuela",
+       "979 m"
+      ],
+      [
+       "Largest island",
+       "Greenland",
+       "about 2.17 million km²"
+      ],
+      [
+       "Longest coastline",
+       "Canada",
+       "more than 200,000 km"
+      ],
+      [
+       "Lowest point on land",
+       "Shore of the Dead Sea",
+       "about 430 m below sea level"
+      ]
+     ]
+    }
+   ],
+   "facts": [
+    "Lake Baikal holds about a fifth of the world's unfrozen fresh surface water.",
+    "Vatican City is much smaller than New York's Central Park.",
+    "The Dead Sea is so salty that people float easily in it.",
+    "Angel Falls is many times taller than Niagara Falls."
+   ],
+   "takeaways": [
+    "Records often depend on definitions, such as what counts as a lake or a river's source.",
+    "Russia is the largest country and Vatican City the smallest.",
+    "Extreme features include Everest (highest), Challenger Deep (deepest) and the Dead Sea shore (lowest land)."
+   ],
+   "check": [
+    {
+     "prompt": "Which is the tallest waterfall in the world?",
+     "answer": "Angel Falls",
+     "options": [
+      "Angel Falls",
+      "Niagara Falls",
+      "Victoria Falls",
+      "Iguazu Falls"
+     ],
+     "explanation": "Angel Falls in Venezuela drops 979 metres."
+    },
+    {
+     "prompt": "Which is the deepest lake in the world?",
+     "answer": "Lake Baikal",
+     "options": [
+      "Lake Baikal",
+      "Lake Superior",
+      "Lake Victoria",
+      "Lake Tanganyika"
+     ],
+     "explanation": "Lake Baikal in Russia is about 1,640 metres deep."
+    },
+    {
+     "prompt": "Which country has the longest coastline?",
+     "answer": "Canada",
+     "options": [
+      "Canada",
+      "Russia",
+      "Indonesia",
+      "Australia"
+     ],
+     "explanation": "Canada's many islands give it a coastline of more than 200,000 km."
+    }
+   ]
+  },
+  {
+   "id": "population",
+   "title": "Population and Demographics",
+   "icon": "users",
+   "summary": "How many people live where, how populations change and what density tells us.",
+   "intro": "Demographics is the study of populations: how big they are, how fast they are growing and how they are made up by age. The United Nations estimated that the world population passed 8 billion in November 2022.",
+   "sections": [
+    {
+     "heading": "Where people live",
+     "body": [
+      "Asia holds about 60 percent of humanity, and Africa about 18 percent. Population is spread unevenly. Large numbers live in river valleys and coastal plains, while deserts, high mountains and polar regions are thinly populated. More than half of the world's people have lived in cities since about 2007."
+     ]
+    },
+    {
+     "heading": "Density versus size",
+     "body": [
+      "Population density is the number of people per square kilometre. It tells you how crowded a place is, not how large its population is. Monaco is among the most densely populated countries, with well over 15,000 people per square kilometre, while Mongolia has fewer than three.",
+      "ATLAS calculates density from the population and area shown in its own dataset, and shows Data unavailable if either value is missing."
+     ]
+    },
+    {
+     "heading": "Growth and change",
+     "body": [
+      "World population growth is slowing as birth rates fall in most regions. The United Nations projects a peak of about 10 billion in the second half of this century. The median age varies from under 20 in several African countries to more than 45 in Japan and parts of Europe, which shapes each country's needs for schools, jobs and care for older people."
+     ]
+    }
+   ],
+   "viz": [
+    {
+     "type": "bars",
+     "title": "World population by United Nations region",
+     "unit": "billion people",
+     "caption": "Approximate, around 2022–2023, based on United Nations World Population Prospects 2022.",
+     "items": [
+      {
+       "label": "Asia",
+       "value": 4.7
+      },
+      {
+       "label": "Africa",
+       "value": 1.4
+      },
+      {
+       "label": "Europe",
+       "value": 0.74
+      },
+      {
+       "label": "Latin America and the Caribbean",
+       "value": 0.66
+      },
+      {
+       "label": "Northern America",
+       "value": 0.38
+      },
+      {
+       "label": "Oceania",
+       "value": 0.045
+      }
+     ]
+    }
+   ],
+   "facts": [
+    "The world population passed 8 billion in November 2022.",
+    "India overtook China as the most populous country in 2023.",
+    "More than half of all people have lived in cities since about 2007.",
+    "Population density is people per square kilometre.",
+    "Birth rates have fallen in most regions, so growth is slowing."
+   ],
+   "takeaways": [
+    "Population is very unevenly spread, and Asia holds about 60 percent of people.",
+    "Density measures crowding, while total population measures size.",
+    "World population growth is slowing and age structures differ widely between countries."
+   ],
+   "check": [
+    {
+     "prompt": "Which continent holds the largest share of the world's population?",
+     "answer": "Asia",
+     "options": [
+      "Asia",
+      "Africa",
+      "Europe",
+      "North America"
+     ],
+     "explanation": "About 60 percent of people live in Asia."
+    },
+    {
+     "prompt": "What does population density measure?",
+     "answer": "People per unit of area",
+     "options": [
+      "People per unit of area",
+      "Births per year",
+      "Total number of cities",
+      "Average age"
+     ],
+     "explanation": "Density is population divided by area, usually people per km²."
+    },
+    {
+     "prompt": "Roughly when did the world's population pass 8 billion?",
+     "answer": "2022",
+     "options": [
+      "2022",
+      "2005",
+      "2012",
+      "2030"
+     ],
+     "explanation": "The United Nations estimated 8 billion in November 2022."
+    }
+   ]
+  },
+  {
+   "id": "capitals",
+   "title": "Countries and Their Capitals",
+   "icon": "flag",
+   "summary": "Why capitals are where they are, famous exceptions and a browsable list from the ATLAS dataset.",
+   "intro": "A capital is the city where a country's government is seated. Capitals are often the largest city, but not always. Some were chosen as compromises or built from scratch.",
+   "sections": [
+    {
+     "heading": "Capitals chosen on purpose",
+     "body": [
+      "Canberra was created as Australia's capital to settle a rivalry between Sydney and Melbourne. Ottawa was chosen partly as a compromise between English-speaking and French-speaking Canada. Brasília was built in the interior of Brazil and inaugurated in 1960, and Abuja replaced Lagos as Nigeria's capital in 1991."
+     ]
+    },
+    {
+     "heading": "More than one capital",
+     "body": [
+      "A few countries split government functions between cities. South Africa has three: Pretoria (executive), Cape Town (legislative) and Bloemfontein (judicial). Bolivia's constitutional capital is Sucre, while the government sits in La Paz. The Netherlands' capital is Amsterdam, but the government sits in The Hague."
+     ]
+    },
+    {
+     "heading": "Learning capitals",
+     "body": [
+      "Group countries by region and learn a small set at a time. Link a capital to a feature: a river, a coast or a mountain. Pay special attention to countries where the capital is not the best-known city, since these are the commonest mistakes. The Quiz Arena's Capital Challenge can help you practise."
+     ]
+    }
+   ],
+   "viz": [
+    {
+     "type": "table",
+     "title": "Capitals that are not the largest city",
+     "caption": "Common examples. The city shown in the last column is the larger one.",
+     "columns": [
+      "Country",
+      "Capital",
+      "Larger city"
+     ],
+     "rows": [
+      [
+       "Australia",
+       "Canberra",
+       "Sydney"
+      ],
+      [
+       "Brazil",
+       "Brasília",
+       "São Paulo"
+      ],
+      [
+       "Canada",
+       "Ottawa",
+       "Toronto"
+      ],
+      [
+       "Türkiye",
+       "Ankara",
+       "Istanbul"
+      ],
+      [
+       "New Zealand",
+       "Wellington",
+       "Auckland"
+      ],
+      [
+       "United States",
+       "Washington, D.C.",
+       "New York City"
+      ],
+      [
+       "Nigeria",
+       "Abuja",
+       "Lagos"
+      ],
+      [
+       "Pakistan",
+       "Islamabad",
+       "Karachi"
+      ],
+      [
+       "Tanzania",
+       "Dodoma",
+       "Dar es Salaam"
+      ]
+     ]
+    },
+    {
+     "type": "capitals",
+     "title": "Browse capitals by continent",
+     "caption": "Built from the ATLAS country dataset."
+    }
+   ],
+   "facts": [
+    "Canberra was purpose-built as Australia's capital.",
+    "South Africa has three capital cities.",
+    "Brasília was inaugurated as Brazil's capital in 1960.",
+    "The Netherlands' capital is Amsterdam, but its government sits in The Hague.",
+    "Nigeria moved its capital from Lagos to Abuja in 1991."
+   ],
+   "takeaways": [
+    "The capital is not always the largest or best-known city.",
+    "Some capitals were planned and built to be neutral or central.",
+    "A few countries divide government functions between several cities."
+   ],
+   "check": [
+    {
+     "prompt": "What is the capital of Australia?",
+     "answer": "Canberra",
+     "options": [
+      "Canberra",
+      "Sydney",
+      "Melbourne",
+      "Perth"
+     ],
+     "explanation": "Canberra is the capital, although Sydney is the largest city."
+    },
+    {
+     "prompt": "What is the capital of Brazil?",
+     "answer": "Brasília",
+     "options": [
+      "Brasília",
+      "Rio de Janeiro",
+      "São Paulo",
+      "Salvador"
+     ],
+     "explanation": "Brasília became the capital in 1960."
+    },
+    {
+     "prompt": "How many capital cities does South Africa have?",
+     "answer": "Three",
+     "options": [
+      "Three",
+      "One",
+      "Two",
+      "Four"
+     ],
+     "explanation": "Pretoria, Cape Town and Bloemfontein share the functions."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "generatedAt": "2026-11-27",
+ "countryCount": 249,
+ "sources": [
+  {
+   "name": "User-supplied countries.json",
+   "covers": "which countries are listed; ISO 3166-1 alpha-2/alpha-3 codes, names, flag emoji"
+  },
+  {
+   "name": "mledoze/countries",
+   "url": "https://github.com/mledoze/countries",
+   "license": "Open Database License (ODbL) 1.0",
+   "version": "commit 5d15c0f, 2026-11-17",
+   "covers": "official names, capitals, region/subregion, area, currencies, official languages, calling codes, land borders, coordinates, landlocked flag, driving side, internet domain"
+  },
+  {
+   "name": "IANA time zone database zone.tab version 2026e",
+   "license": "public domain",
+   "covers": "time zones per country"
+  },
+  {
+   "name": "Natural Earth 1:10m admin-0 countries via datasets/geo-countries (public domain / ODC-PDDL 1.0), commit ca3b715, 2026-10-16",
+   "covers": "country shapes for the 3D globe (data/globe-countries.json) and the 2D map (maps/world-map.svg)"
+  },
+  {
+   "name": "World Bank SP.POP.TOTL via datasets/population (ODC-PDDL 1.0), commit d4b1a4a, 2026-10-01",
+   "covers": "population (latest year available per country in that table)"
+  }
+ ],
+ "coverage": {
+  "capital": 244,
+  "continent": 249,
+  "population": 215,
+  "areaKm2": 248,
+  "currencies": 245,
+  "languages": 248,
+  "timezones": 247,
+  "borders": 163,
+  "coordinates": 249
+ },
+ "notes": [
+  "The list contains every entry of the supplied file (including territories), not only sovereign states.",
+  "Continent is derived from the source region; the Americas are split at the subregion \"South America\". Antarctica is the source region \"Antarctic\".",
+  "Languages are those recorded as official in the source, not all languages spoken. Territories have no land borders unless the source lists them.",
+  "One-sided border entries in the source were removed (the other country does not list them back): LKA->IND.",
+  "Time zones are the IANA zones assigned to each country, shown with the standard (non-daylight-saving) UTC offset computed for 2026. Countries without an IANA entry keep null.",
+  "Coastline length is not in any bundled source and stays null (\"Data unavailable\").",
+  "Population is the latest year found in the population table; each value carries its own year. Countries absent from that table keep null."
+ ]
+}
